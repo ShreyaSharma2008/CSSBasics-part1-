@@ -53,3 +53,75 @@ h2 {
   border: 1px solid black;
   overflow: auto;
 }
+span{
+  background-color: chartreuse;
+  width: 100px;
+}
+.div1{
+  width: 200px;
+  height: 50px;
+  background-color: aquamarine;
+}
+.div2{
+  width: 200px;
+  height: 50px;
+  background-color: blue;
+}
+.inlineBox1, .inlineBox2, .inlineBox3{
+  width: 150px;
+  height: 100px;
+  margin: 10px;
+  display: inline-block;
+}
+.para1{
+  display: none;
+}
+.para2{
+  visibility: hidden;
+}
+.rgbaDiv{
+  width: 200px;
+  height: 200px;
+  background-color: rgba(255, 0, 0, 0.5);
+}
+.d1,.d2,.d3{
+  height: 100px;
+  width: 100px;
+}
+.d1{
+  background-color: olive;
+  opacity: 0.5;
+}
+.d2{
+  background-color: orchid;
+  opacity: 0.5;
+}
+.d3{
+  background-color: khaki;
+  opacity: 0.5;
+
+}
+.parent{
+  width: 400px;
+}
+.child{
+  width: 50%;
+}
+.emDiv{
+  font-size: 20px;
+  padding: 2em;
+}
+html{
+  font-size: 16px;
+}
+#Rem{
+  font-size: 2rem;
+  color: black;
+  background-color: white;
+}
+.image-div{
+  height: 300px;
+  background-image: url("https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-size: cover;
+  margin: auto;
+}
